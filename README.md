@@ -424,6 +424,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0024-swap-nodes-in-pairs](https://github.com/tripati291/leetquest/tree/master/0024-swap-nodes-in-pairs) |
 | [0044-wildcard-matching](https://github.com/tripati291/leetquest/tree/master/0044-wildcard-matching) |
 | [0143-reorder-list](https://github.com/tripati291/leetquest/tree/master/0143-reorder-list) |
 | [0509-fibonacci-number](https://github.com/tripati291/leetquest/tree/master/0509-fibonacci-number) |
@@ -435,6 +436,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0024-swap-nodes-in-pairs](https://github.com/tripati291/leetquest/tree/master/0024-swap-nodes-in-pairs) |
 | [0086-partition-list](https://github.com/tripati291/leetquest/tree/master/0086-partition-list) |
 | [0143-reorder-list](https://github.com/tripati291/leetquest/tree/master/0143-reorder-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/tripati291/leetquest/tree/master/0237-delete-node-in-a-linked-list) |
