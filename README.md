@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/tripati291/leetquest/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/tripati291/leetquest/tree/master/0004-median-of-two-sorted-arrays) |
+| [0049-group-anagrams](https://github.com/tripati291/leetquest/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/tripati291/leetquest/tree/master/0054-spiral-matrix) |
 | [0078-subsets](https://github.com/tripati291/leetquest/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/tripati291/leetquest/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/tripati291/leetquest/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/tripati291/leetquest/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/tripati291/leetquest/tree/master/0128-longest-consecutive-sequence) |
 | [0202-happy-number](https://github.com/tripati291/leetquest/tree/master/0202-happy-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/tripati291/leetquest/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -280,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/tripati291/leetquest/tree/master/0022-generate-parentheses) |
 | [0038-count-and-say](https://github.com/tripati291/leetquest/tree/master/0038-count-and-say) |
 | [0044-wildcard-matching](https://github.com/tripati291/leetquest/tree/master/0044-wildcard-matching) |
+| [0049-group-anagrams](https://github.com/tripati291/leetquest/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/tripati291/leetquest/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/tripati291/leetquest/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/tripati291/leetquest/tree/master/0115-distinct-subsequences) |
@@ -477,6 +480,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/tripati291/leetquest/tree/master/0049-group-anagrams) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/tripati291/leetquest/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0368-largest-divisible-subset](https://github.com/tripati291/leetquest/tree/master/0368-largest-divisible-subset) |
 | [0455-assign-cookies](https://github.com/tripati291/leetquest/tree/master/0455-assign-cookies) |
