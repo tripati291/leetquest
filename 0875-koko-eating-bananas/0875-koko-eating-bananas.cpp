@@ -2,9 +2,8 @@ class Solution {
 public:
     int minEatingSpeed(vector<int>& piles, int h) {
         int n= piles.size();
-        sort(piles.begin(), piles.end());
         int low = 1;
-        int high = piles[n-1];
+        int high = *max_element(piles.begin(), piles.end());
         int mini = INT_MAX  ;
         while(high >= low) {
             int mid = low + (high-low)/2;
