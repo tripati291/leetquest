@@ -7,7 +7,7 @@ public:
             pq.push(nums[i]);
         }
         vector<int> arr;
-        while(arr.size()<n) {
+        while(!pq.empty()) {
             int x = pq.top();
             pq.pop();
             int y = pq.top();
