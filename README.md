@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1840-maximum-building-height](https://github.com/tripati291/leetquest/tree/master/1840-maximum-building-height) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/tripati291/leetquest/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/tripati291/leetquest/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [1962-remove-stones-to-minimize-the-total](https://github.com/tripati291/leetquest/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/tripati291/leetquest/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/tripati291/leetquest/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/tripati291/leetquest/tree/master/1992-find-all-groups-of-farmland) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1753-maximum-score-from-removing-stones](https://github.com/tripati291/leetquest/tree/master/1753-maximum-score-from-removing-stones) |
 | [1833-maximum-ice-cream-bars](https://github.com/tripati291/leetquest/tree/master/1833-maximum-ice-cream-bars) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/tripati291/leetquest/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
+| [1962-remove-stones-to-minimize-the-total](https://github.com/tripati291/leetquest/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2029-stone-game-ix](https://github.com/tripati291/leetquest/tree/master/2029-stone-game-ix) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/tripati291/leetquest/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2285-maximum-total-importance-of-roads](https://github.com/tripati291/leetquest/tree/master/2285-maximum-total-importance-of-roads) |
@@ -219,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1338-reduce-array-size-to-the-half](https://github.com/tripati291/leetquest/tree/master/1338-reduce-array-size-to-the-half) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/tripati291/leetquest/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1753-maximum-score-from-removing-stones](https://github.com/tripati291/leetquest/tree/master/1753-maximum-score-from-removing-stones) |
+| [1962-remove-stones-to-minimize-the-total](https://github.com/tripati291/leetquest/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2285-maximum-total-importance-of-roads](https://github.com/tripati291/leetquest/tree/master/2285-maximum-total-importance-of-roads) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/tripati291/leetquest/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2335-minimum-amount-of-time-to-fill-cups](https://github.com/tripati291/leetquest/tree/master/2335-minimum-amount-of-time-to-fill-cups) |
