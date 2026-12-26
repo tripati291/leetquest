@@ -11,28 +11,25 @@
 class Solution {
 public:
     ListNode* mergeNodes(ListNode* head) {
+        ListNode* curr = head;
         ListNode* temp = head->next;
-        ListNode* start= nullptr;
-        ListNode* tail = nullptr;
         int ans =0;
         while(temp) {
             if(temp->val != 0) {
                 ans+= temp->val;
             }
             else {
-                ListNode* newnode = new ListNode(ans);
-                if(start == nullptr) {
-                    start = newnode;
-                    tail = newnode;
+                curr->val = ans;
+                ans = 0;
+                if(temp->next != nullptr) {
+                    curr = curr->next;
                 }
                 else {
-                    tail->next= newnode;
-                    tail= newnode;
+                    curr->next = nullptr;
                 }
-                ans=0;
             }
             temp= temp->next;
         }
-        return start;
+        return head;
     }
 };
