@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/tripati291/leetquest/tree/master/0877-stone-game) |
 | [0904-fruit-into-baskets](https://github.com/tripati291/leetquest/tree/master/0904-fruit-into-baskets) |
 | [0973-k-closest-points-to-origin](https://github.com/tripati291/leetquest/tree/master/0973-k-closest-points-to-origin) |
+| [0997-find-the-town-judge](https://github.com/tripati291/leetquest/tree/master/0997-find-the-town-judge) |
 | [1048-longest-string-chain](https://github.com/tripati291/leetquest/tree/master/1048-longest-string-chain) |
 | [1140-stone-game-ii](https://github.com/tripati291/leetquest/tree/master/1140-stone-game-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/tripati291/leetquest/tree/master/1202-smallest-string-with-swaps) |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0767-reorganize-string](https://github.com/tripati291/leetquest/tree/master/0767-reorganize-string) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/tripati291/leetquest/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0904-fruit-into-baskets](https://github.com/tripati291/leetquest/tree/master/0904-fruit-into-baskets) |
+| [0997-find-the-town-judge](https://github.com/tripati291/leetquest/tree/master/0997-find-the-town-judge) |
 | [1048-longest-string-chain](https://github.com/tripati291/leetquest/tree/master/1048-longest-string-chain) |
 | [1189-maximum-number-of-balloons](https://github.com/tripati291/leetquest/tree/master/1189-maximum-number-of-balloons) |
 | [1202-smallest-string-with-swaps](https://github.com/tripati291/leetquest/tree/master/1202-smallest-string-with-swaps) |
@@ -720,6 +722,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0997-find-the-town-judge](https://github.com/tripati291/leetquest/tree/master/0997-find-the-town-judge) |
 | [1791-find-center-of-star-graph](https://github.com/tripati291/leetquest/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/tripati291/leetquest/tree/master/1971-find-if-path-exists-in-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/tripati291/leetquest/tree/master/2097-valid-arrangement-of-pairs) |
