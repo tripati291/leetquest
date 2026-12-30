@@ -11,21 +11,17 @@
  */
 class Solution {
 public:
-    void dfs(TreeNode* root, vector<int>& ans) {
-        if(root == NULL) return;
-        dfs(root->left, ans);
-        dfs(root->right, ans);
-        ans.push_back(root->val);
-    }
     int rangeSumBST(TreeNode* root, int low, int high) {
-        vector<int> ans;
-        dfs(root , ans);
-        int x=0;
-        for(auto& it: ans) {
-            if(it >= low && it <= high) {
-                x += it;
-            }
+        if(root== NULL) { return 0; } 
+        if(root->val < low) {
+            return rangeSumBST(root->right, low, high);
         }
-        return x;
+        else if(root->val > high) {
+            return rangeSumBST(root->left, low, high);
+        }
+        else {
+            return root->val + rangeSumBST(root->left, low, high) + rangeSumBST(root->right, low, high);
+        }
+        
     }
 };
