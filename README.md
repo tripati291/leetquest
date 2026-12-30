@@ -240,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1338-reduce-array-size-to-the-half](https://github.com/tripati291/leetquest/tree/master/1338-reduce-array-size-to-the-half) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/tripati291/leetquest/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1753-maximum-score-from-removing-stones](https://github.com/tripati291/leetquest/tree/master/1753-maximum-score-from-removing-stones) |
+| [1845-seat-reservation-manager](https://github.com/tripati291/leetquest/tree/master/1845-seat-reservation-manager) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/tripati291/leetquest/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2285-maximum-total-importance-of-roads](https://github.com/tripati291/leetquest/tree/master/2285-maximum-total-importance-of-roads) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/tripati291/leetquest/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -923,6 +924,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0705-design-hashset](https://github.com/tripati291/leetquest/tree/master/0705-design-hashset) |
 | [1603-design-parking-system](https://github.com/tripati291/leetquest/tree/master/1603-design-parking-system) |
+| [1845-seat-reservation-manager](https://github.com/tripati291/leetquest/tree/master/1845-seat-reservation-manager) |
 ## Binary Search Tree
 |  |
 | ------- |
